@@ -79,9 +79,8 @@ function isAtivityCompleted(array $events){
 # Flow FrameWork概要
 ## SDKメソッドとFlow FrameWorkで提供されているクラス等の関係
 スタータ/ワーカは以下のクラスメソッドで実行される
-![概要](https://s3-ap-northeast-1.amazonaws.com/swf.kuredev.info/FlowFramework%E3%81%A8%E3%81%AE%E9%96%A2%E4%BF%82.png)
 
-![フロー図](https://s3.ap-northeast-1.amazonaws.com/swf.kuredev.info/ff2.png)
+![ruby](https://user-images.githubusercontent.com/1259315/90606249-807ede00-e23a-11ea-8a6a-4aff99e166f9.png)
 
 ## デサイダの実装方法
 「AWS::Flow::Workflows」を継承したクラスでワークフローのロジックを簡易に実装可能
