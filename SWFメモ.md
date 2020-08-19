@@ -82,6 +82,8 @@ function isAtivityCompleted(array $events){
 
 ![ruby](https://user-images.githubusercontent.com/1259315/90606249-807ede00-e23a-11ea-8a6a-4aff99e166f9.png)
 
+![hyou](https://user-images.githubusercontent.com/1259315/90606733-2e8a8800-e23b-11ea-87e9-73405a8e3214.png)
+
 ## デサイダの実装方法
 「AWS::Flow::Workflows」を継承したクラスでワークフローのロジックを簡易に実装可能
 https://docs.aws.amazon.com/amazonswf/latest/awsrbflowguide/programming-workflow-patterns.html
